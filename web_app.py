@@ -64,10 +64,10 @@ body{font-family:Inter,sans-serif;background:#0b0f19;color:#f3f4f6}.mono{font-fa
 <div class="flex items-center space-x-3"><div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-cyan-500 to-blue-600 flex items-center justify-center font-bold text-xl">⚡</div><div><h1 class="text-2xl font-bold text-cyan-400">MIDxCYBERZONE</h1><p class="text-xs text-gray-400">BR Rank Squad Control Web Dashboard</p></div></div>
 <div class="mt-4 sm:mt-0 flex items-center space-x-3"><div id="statusBadge" class="flex items-center space-x-2 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-semibold"><span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span><span id="statusText">System Ready</span></div><button onclick="stopProcess()" id="stopBtn" class="hidden px-3 py-1.5 rounded-lg bg-red-600 text-white text-xs font-semibold">⏹ Stop Task</button></div></header>
 <div class="grid grid-cols-1 lg:grid-cols-3 gap-6"><div class="space-y-6">
-<div class="bg-gray-900/80 p-5 rounded-2xl border border-gray-800 space-y-4"><div class="flex items-center justify-between"><h2 class="font-bold">🎯 Start BR Matches</h2><span class="text-xs text-blue-400">BR RANK</span></div><p class="text-xs text-gray-400">Runs parallel squad matches using accounts from accs.txt.</p><label class="block text-xs">Matches per Squad<input type="number" id="matchRounds" value="5" min="1" max="1000" class="mt-1 w-full bg-gray-950 border border-gray-700 rounded-xl px-3 py-2 text-sm"></label><button onclick="startMatches()" class="w-full bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-semibold py-2.5 rounded-xl">🚀 Launch BR Matches</button></div>
-<div class="bg-gray-900/80 p-5 rounded-2xl border border-gray-800 space-y-4"><div class="flex items-center justify-between"><h2 class="font-bold">👤 Guest Generator</h2><span class="text-xs text-cyan-400">Fast Gen</span></div><div class="grid grid-cols-2 gap-3"><label class="text-xs">Count<input type="number" id="genCount" value="4" min="1" max="20" class="mt-1 w-full bg-gray-950 border border-gray-700 rounded-xl px-3 py-2 text-sm"></label><label class="text-xs">Name<input type="text" id="genName" value="Guest" class="mt-1 w-full bg-gray-950 border border-gray-700 rounded-xl px-3 py-2 text-sm"></label></div><button onclick="generateAccounts()" class="w-full bg-gradient-to-r from-cyan-600 to-teal-600 text-white font-semibold py-2.5 rounded-xl">⚡ Generate Guest Accounts</button></div>
-<div class="bg-gray-900/80 p-5 rounded-2xl border border-gray-800 space-y-4"><div class="flex items-center justify-between"><h2 class="font-bold">🏰 Guild Join</h2><span class="text-xs text-violet-400">GUILD</span></div><p class="text-xs text-gray-400">Enter the Guild ID and the Guild Join menu choice configured in app.py.</p><label class="block text-xs">Guild ID<input type="text" id="guildId" required maxlength="64" placeholder="Enter Guild ID" class="mt-1 w-full bg-gray-950 border border-gray-700 rounded-xl px-3 py-2 text-sm"></label><label class="block text-xs">app.py menu choice for Guild Join<input type="number" id="guildMenuChoice" required min="1" max="99" placeholder="Menu option" class="mt-1 w-full bg-gray-950 border border-gray-700 rounded-xl px-3 py-2 text-sm"></label><button onclick="joinGuild()" class="w-full bg-gradient-to-r from-violet-600 to-fuchsia-600 hover:from-violet-500 hover:to-fuchsia-500 text-white font-semibold py-2.5 rounded-xl shadow-lg transition">🏰 Guild Join</button></div>
-<div class="bg-gray-900/80 p-5 rounded-2xl border border-gray-800 space-y-3"><h2 class="font-bold">➕ Add Account</h2><input type="text" id="newAccountLine" placeholder="UID|PASSWORD||IND||||||4" class="w-full bg-gray-950 border border-gray-700 rounded-xl px-3 py-2 text-xs"><button onclick="addAccount()" class="w-full bg-gray-800 text-gray-200 py-2 rounded-xl text-xs">Save to accs.txt</button></div>
+<div class="bg-gray-900/80 p-5 rounded-2xl border border-gray-800 space-y-4"><div class="flex items-center justify-between"><h2 class="font-bold">🎯 Start BR Matches</h2><span class="text-xs text-blue-400">BR RANK</span></div><p class="text-xs text-gray-400">Runs parallel squad matches using accounts from accs.txt.</p><label class="block text-xs">Matches per Squad<input type="number" id="matchRounds" value="5" min="1" max="1000" class="mt-1 w-full bg-gray-950 border border-gray-700 rounded-xl px-3 py-2 text-sm"></label><button onclick="startMatches()" class="w-full bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-semibold py-2.5 rounded-xl shadow-lg transition">🚀 Launch BR Matches</button></div>
+<div class="bg-gray-900/80 p-5 rounded-2xl border border-gray-800 space-y-4"><div class="flex items-center justify-between"><h2 class="font-bold">👤 Guest Generator</h2><span class="text-xs text-cyan-400">Fast Gen</span></div><div class="grid grid-cols-2 gap-3"><label class="text-xs">Count<input type="number" id="genCount" value="4" min="1" max="20" class="mt-1 w-full bg-gray-950 border border-gray-700 rounded-xl px-3 py-2 text-sm"></label><label class="text-xs">Name<input type="text" id="genName" value="Guest" class="mt-1 w-full bg-gray-950 border border-gray-700 rounded-xl px-3 py-2 text-sm"></label></div><button onclick="generateAccounts()" class="w-full bg-gradient-to-r from-cyan-600 to-teal-600 hover:from-cyan-500 hover:to-teal-500 text-white font-semibold py-2.5 rounded-xl shadow-lg transition">⚡ Generate Guest Accounts</button></div>
+<div class="bg-gray-900/80 p-5 rounded-2xl border border-gray-800 space-y-4"><div class="flex items-center justify-between"><h2 class="font-bold">🏰 Guild Join</h2><span class="text-xs text-violet-400">GUILD</span></div><p class="text-xs text-gray-400">Join a guild using the saved accounts in accs.txt.</p><label class="block text-xs font-medium text-gray-300">Guild ID<input type="text" id="guildId" required maxlength="64" placeholder="3055876886" class="mt-1 w-full bg-gray-950 border border-gray-700 rounded-xl px-3 py-2 text-sm text-gray-200 focus:outline-none focus:border-violet-500"></label><button onclick="joinGuild()" class="w-full bg-gradient-to-r from-violet-600 to-fuchsia-600 hover:from-violet-500 hover:to-fuchsia-500 text-white font-semibold py-2.5 rounded-xl shadow-lg transition">🏰 Join Guild</button></div>
+<div class="bg-gray-900/80 p-5 rounded-2xl border border-gray-800 space-y-3"><h2 class="font-bold">➕ Add Account</h2><input type="text" id="newAccountLine" placeholder="UID|PASSWORD||IND||||||4" class="w-full bg-gray-950 border border-gray-700 rounded-xl px-3 py-2 text-xs"><button onclick="addAccount()" class="w-full bg-gray-800 hover:bg-gray-700 text-gray-200 py-2 rounded-xl text-xs transition">Save to accs.txt</button></div>
 </div><div class="space-y-6 lg:col-span-2"><div class="bg-gray-950 rounded-2xl border border-gray-800 shadow-2xl overflow-hidden flex flex-col h-[420px]"><div class="bg-gray-900 px-4 py-2.5 border-b border-gray-800 flex items-center justify-between"><span class="text-xs text-gray-400 mono">live-console.log</span><button onclick="clearConsole()" class="text-xs text-gray-400">Clear Logs</button></div><div id="consoleOutput" class="flex-1 p-4 overflow-y-auto terminal-scroll mono text-xs leading-relaxed space-y-1 text-emerald-400"><div class="text-gray-500">--- Live Terminal Output Ready ---</div></div></div>
 <div class="bg-gray-900/80 p-5 rounded-2xl border border-gray-800 space-y-3"><div class="flex justify-between items-center"><h2 class="font-bold">📋 Saved Accounts (<span id="accCount">0</span>)</h2><button onclick="fetchAccounts()" class="text-xs text-cyan-400">Refresh</button></div><div id="accountsTable" class="max-h-48 overflow-y-auto terminal-scroll divide-y divide-gray-800 text-xs"><p class="text-gray-500 py-3 text-center">Loading accounts...</p></div></div></div></div></div>
 <script>
@@ -80,7 +80,7 @@ async function fetchAccounts(){try{const list=await(await fetch('/api/accounts')
 async function postAction(url,body,label){appendLog('[PANEL] '+label);try{const r=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}),d=await r.json();if(!r.ok)appendLog('[PANEL] '+(d.error||'Failed to start task'));checkStatus()}catch(e){appendLog('[PANEL] Request failed: '+e.message)}}
 function startMatches(){const rounds=parseInt(document.getElementById('matchRounds').value||'5',10);return postAction('/api/run/matches',{rounds},`Requesting ${rounds} BR match(es)...`)}
 function generateAccounts(){const count=parseInt(document.getElementById('genCount').value||'4',10),name=document.getElementById('genName').value||'Guest';return postAction('/api/run/generate',{count,name},`Requesting ${count} guest account(s)...`)}
-function joinGuild(){const guildId=document.getElementById('guildId').value.trim(),menuChoice=parseInt(document.getElementById('guildMenuChoice').value,10);if(!guildId){alert('Enter a Guild ID');return}if(!Number.isInteger(menuChoice)||menuChoice<1||menuChoice>99){alert('Enter the Guild Join menu choice used by app.py');return}return postAction('/api/run/guild-join',{guild_id:guildId,menu_choice:menuChoice},`Starting Guild Join for ID ${guildId} (app.py menu choice ${menuChoice})...`)}
+function joinGuild(){const guildId=document.getElementById('guildId').value.trim();if(!guildId){alert('Enter a Guild ID');return}return postAction('/api/run/guild-join',{guild_id:guildId},`Requesting Guild Join for ID ${guildId} using saved accounts...`)}
 async function stopProcess(){await fetch('/api/run/stop',{method:'POST'});appendLog('[PANEL] Stop signal sent.');setTimeout(checkStatus,1000)}
 async function addAccount(){const input=document.getElementById('newAccountLine'),val=input.value.trim();if(!val)return;await fetch('/api/accounts',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({line:val})});input.value='';fetchAccounts()}
 async function deleteAccount(idx){if(!confirm('Remove account #'+idx+'?'))return;await fetch('/api/accounts?index='+idx,{method:'DELETE'});fetchAccounts()}
@@ -185,24 +185,28 @@ async def run_generate_handler(request):
 
 
 async def run_guild_join_handler(request):
-    """Run app.py's Guild Join menu flow and stream its stdout/stderr to the dashboard."""
+    """Run app.py's Guild Join menu option (2) with the requested ID."""
     try:
         data = await request.json()
         guild_id = str(data.get("guild_id", "")).strip()
-        menu_choice = int(data.get("menu_choice"))
         if not guild_id or len(guild_id) > 64 or "\n" in guild_id or "\r" in guild_id:
             raise ValueError
-        if not 1 <= menu_choice <= 99:
-            raise ValueError
     except (ValueError, TypeError):
-        return web.json_response({"error": "Provide a valid Guild ID and app.py menu choice (1-99)"}, status=400)
-    proc = await start_process("app.py", f"Guild Join ({guild_id})",
-                               f"{menu_choice}\n{guild_id}\n0\n",
-                               f"--- Starting Guild Join for Guild ID {guild_id} (menu choice {menu_choice}) ---",
-                               "--- Guild Join Process Finished")
+        return web.json_response({"error": "Provide a valid Guild ID"}, status=400)
+
+    accounts = load_saved_accounts()
+    if not accounts:
+        return web.json_response({"error": "No saved accounts found in accs.txt"}, status=400)
+
+    # app.py is the repository's protected menu launcher. Its Guild Join menu
+    # action is option 2; supply the ID and then the standard 0 menu exit.
+    proc = await start_process(
+        "app.py", f"Guild Join ({guild_id})", f"2\n{guild_id}\n0\n",
+        f"--- Starting Guild Join for Guild ID {guild_id} using {len(accounts)} saved account(s) ---",
+        "--- Guild Join Process Finished")
     if proc is None:
         return web.json_response({"error": "Another task is already running"}, status=400)
-    return web.json_response({"started": True, "guild_id": guild_id})
+    return web.json_response({"started": True, "guild_id": guild_id, "accounts": len(accounts)})
 
 
 async def run_stop_handler(request):
